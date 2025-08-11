@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "152940626715",
+    "project_id": "e-commerce-daraz-c4dfe",
+    "storage_bucket": "e-commerce-daraz-c4dfe.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:152940626715:android:ee7c88fa208b7d7e5a89be",
+        "android_client_info": {
+          "package_name": "com.example.loginpage"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCwyLyl14w1dleqqmNtGAGJ_9eWTIMiQO8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
