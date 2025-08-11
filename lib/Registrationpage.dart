@@ -129,7 +129,7 @@ class _SignuppageState extends State<signup> {
                             width: 5.0),
                       ),
                       fillColor: Colors.white60,
-                      hintText: "Enter your phone number",
+                      hintText: "Enter your phone number please",
                       prefixIcon: Icon(Icons.phone),
                     ),),
                   SizedBox(height: 10,),
